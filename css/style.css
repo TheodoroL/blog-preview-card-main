@@ -1,0 +1,90 @@
+@font-face {
+    font-family: "Figtree";
+    src: url(../assets/fonts/Figtree-VariableFont_wght.ttf);
+    font-weight: 400 800;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Figtree-Italic";
+    src: url(../assets/fonts/Figtree-Italic-VariableFont_wght.ttf);
+    font-weight: 400 800;
+    font-style: italic;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4d04e;
+    /* amarelo de fundo */
+    font-family: "Figtree", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+main article {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    border: 1px solid #121212;
+    border-radius: 20px;
+    width: 380px;
+    padding: 20px;
+    box-shadow: 8px 8px 0px #121212;
+    gap: 16px;
+}
+
+.card-img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #f4d04e;
+    padding: 4px 12px;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+time {
+    display: block;
+    margin: 8px 0;
+    font-size: 14px;
+    color: #6b6b6b;
+    font-family: "Figtree-Italic";
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+}
+
+
+p {
+    color: #6b6b6b;
+    font-family: "Figtree-Italic";
+    padding: 0.75rem 0;
+}
+
+.card-footer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.author-img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+}
